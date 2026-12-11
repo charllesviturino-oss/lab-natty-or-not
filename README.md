@@ -24,7 +24,7 @@ Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisicu
 
 Guia Rápido: **Thule Nova**
 *A ilha tecnológica no limite do Atlântico Norte*
-<img width="896" height="1200" alt="travel-magazine-cover-futuristic-island-of-thule (1)" src="https://github.com/user-attachments/assets/ba600300-f887-44b0-a329-56a751dcb542" />
+![descrição](travel-magazine-cover-futuristic-island-of-thule(1).png)
 
 ## 📒 Descrição do projeto
 
@@ -60,7 +60,7 @@ Lendária por séculos como "o fim do mundo conhecido", **Thule** reapareceu em 
 ### 1. 🌌 Observatório Aurora Dome
 Uma cúpula de vidro inteligente que bloqueia a poluição luminosa e amplia a aurora com realidade aumentada leve. Cada visitante vê o céu com constelações e lendas nórdicas sobrepostas.
 **Dica:** reserve o horário das 22h com 2 semanas de antecedência.
-<img width="1344" height="756" alt="interior-of-a-futuristic-smart-glass-observatory-d" src="https://github.com/user-attachments/assets/3ce58053-cfe3-4e8e-9086-24a58f3af799" />
+![descrição](interior-of-a-futuristic-smart-glass-observatory-d.png)
 
 ### 2. 🏛️ Museu Vivo das Lendas
 Aqui o mito da Thule antiga ganha holografia imersiva. Você caminha pelos relatos de Píteas, o navegador grego que teria descoberto a ilha, em salas que mudam conforme o clima lá fora.
